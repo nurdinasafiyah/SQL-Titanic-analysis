@@ -1,6 +1,10 @@
 -- Cleaning Data in SQL 
 -- Skills used :SELECT, WHERE, WHEN, GROUPBY, ORDERBY, CASE, 
 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 -- 1) Survival rate by age group
 WITH typed AS (
   SELECT
@@ -29,6 +33,10 @@ FROM bucketed
 GROUP BY age_group
 ORDER BY CASE age_group WHEN 'children' THEN 1 WHEN 'adult' THEN 2 WHEN 'elderly' THEN 3 ELSE 4 END;
 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 -- 2) Survival rate by sex
 SELECT
   Sex,
@@ -38,6 +46,10 @@ FROM passengers
 GROUP BY Sex
 ORDER BY Sex;
 
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+
 -- 3) Survival rate by ticket class
 SELECT
   Pclass,
@@ -46,6 +58,10 @@ SELECT
 FROM passengers
 GROUP BY Pclass
 ORDER BY Pclass;
+
+
+----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
 
 -- 4) Survival rate by sex x class
 SELECT
